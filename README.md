@@ -18,33 +18,11 @@ My work sits where **Revenue Operations** meets **AI systems**: practical automa
 
 ### How I Design AI for RevOps
 
-```mermaid
-flowchart LR
-    subgraph Context["Live Context"]
-        Ask["Operator Ask / Trigger"]
-        Data["Live CRM, Billing & Support APIs"]
-        Memory["Shared Memory<br/>Decisions, Playbooks & Lessons"]
-    end
-
-    subgraph Gate["Human-in-the-Loop Gate"]
-        Agent["AI Agent<br/>(Dry-Run Default)"]
-        Preview["Preview Exact Change"]
-        Approve{"Human<br/>Approves?"}
-    end
-
-    subgraph Outcome["Auditable Execution"]
-        Write["Execute Once<br/>(Idempotent Write)"]
-        Stop["No-Op / Draft Only"]
-        Ledger["Write Ledger &<br/>Rollback Trail"]
-    end
-
-    Ask --> Agent
-    Data --> Agent
-    Memory <--> Agent
-    Agent --> Preview --> Approve
-    Approve -->|"Yes"| Write --> Ledger --> Memory
-    Approve -->|"No"| Stop
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/revops-ai-loop-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/revops-ai-loop-light.svg" />
+  <img alt="How I Design AI for RevOps — Live Context to Human-in-the-Loop Gate to Auditable Execution" src="./assets/revops-ai-loop-light.svg" width="100%" />
+</picture>
 
 - **Guardrails before autonomy.** Fail-closed dry-run defaults, explicit human approval on writes, one-shot execution locks, and an audit log you can unwind.
 - **Honest trade-offs.** Documenting failure modes, rate limits, and invariants that must not break—not just the happy path.
