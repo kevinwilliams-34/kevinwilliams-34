@@ -1,46 +1,66 @@
-# Hi, I'm Kevin Williams
+# Kevin Williams
 
-**GTM Systems · RevOps · AI Ops** - Atlanta, GA  
-[Connect on LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)
+**GTM Systems · RevOps · AI Ops** — Atlanta, GA · [LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)
 
-I'm a RevOps operator who builds. I turn messy GTM workflows, CRM data and scattered team knowledge into tools people can trust, and I learn the craft of software by shipping them.
+I'm a RevOps operator who builds. I turn messy GTM workflows, CRM data, and scattered team knowledge into internal tools people can trust—learning core software fundamentals (APIs, write guardrails, persistent state, deployment, and operational trade-offs) by shipping them.
 
-My work sits where **Revenue Operations** meets **AI systems**: useful automation, with a person in control of what matters.
+My work sits where **Revenue Operations** meets **AI systems**: practical automation that moves fast, with a human firmly in control of what changes.
 
 ---
 
-### What I work on
+### What I Build
 
-- **CRM and pipeline:** clean data, clear stages and reporting people believe
-- **Connected systems:** keeping sales, billing and support tools in sync
-- **AI agents and automation:** assistants that answer from live data and ask before they change it
+| CRM & Pipeline Integrity | Connected GTM Systems | Guardrailed AI Ops |
+| --- | --- | --- |
+| Clean schemas, disciplined lifecycle stages, and reporting teams actually trust | Bidirectional syncs and health watchdogs keeping sales, billing, and support aligned | Agents that answer from live data, preview every mutation, and ask before writing |
 
-### How I design AI for RevOps
+---
+
+### How I Design AI for RevOps
 
 ```mermaid
-flowchart TB
-    Ask["Question or request"] --> Agent["AI agent"]
-    Memory["Shared memory<br/>decisions, playbooks, lessons"] <--> Agent
-    Data["Live CRM, billing<br/>and support data"] --> Agent
-    Agent --> Preview["Preview the change"]
-    Preview --> Approve{"Person approves?"}
-    Approve -->|Yes| Write["Make the change"]
-    Approve -->|No| Stop["Nothing changes"]
-    Write --> Log["Log it, verify it,<br/>make it undoable"]
-    Log --> Memory
+flowchart LR
+    subgraph Context["Live Context"]
+        Ask["Operator Ask / Trigger"]
+        Data["Live CRM, Billing & Support APIs"]
+        Memory["Shared Memory<br/>Decisions, Playbooks & Lessons"]
+    end
+
+    subgraph Gate["Human-in-the-Loop Gate"]
+        Agent["AI Agent<br/>(Dry-Run Default)"]
+        Preview["Preview Exact Change"]
+        Approve{"Human<br/>Approves?"}
+    end
+
+    subgraph Outcome["Auditable Execution"]
+        Write["Execute Once<br/>(Idempotent Write)"]
+        Stop["No-Op / Draft Only"]
+        Ledger["Write Ledger &<br/>Rollback Trail"]
+    end
+
+    Ask --> Agent
+    Data --> Agent
+    Memory <--> Agent
+    Agent --> Preview --> Approve
+    Approve -->|"Yes"| Write --> Ledger --> Memory
+    Approve -->|"No"| Stop
 ```
 
-- **Guardrails before autonomy.** Dry run by default, human approval for writes, and a log of every change.
-- **Honest trade-offs.** I document what can break, not just the happy path.
-- **Context that compounds.** Decisions and lessons carry forward, so agents don't start cold.
+- **Guardrails before autonomy.** Fail-closed dry-run defaults, explicit human approval on writes, one-shot execution locks, and an audit log you can unwind.
+- **Honest trade-offs.** Documenting failure modes, rate limits, and invariants that must not break—not just the happy path.
+- **Context that compounds.** Separating durable institutional memory from stateless runs so agents don't start every session cold.
 
-### Core stack
+---
 
-- **GTM and ops:** HubSpot, Salesforce, Stripe, Outreach, Slack, Linear, Notion, Intercom, Metabase
-- **Build:** TypeScript, Python, SQL, Node.js, Bun
-- **Cloud and data:** Cloudflare Workers, Vercel, Supabase (Postgres), Fly.io
-- **AI:** Claude Code, Codex, Cursor, MCP, OpenAI and Anthropic APIs
+### Core Stack
 
-### What's next
+| Layer | Tools |
+| --- | --- |
+| **GTM & Ops** | HubSpot · Salesforce · Stripe · Outreach · Slack · Linear · Notion · Intercom · Metabase |
+| **Build** | TypeScript · Python · SQL · Node.js · Bun |
+| **Cloud & Data** | Cloudflare Workers (D1, KV, Queues, Vectorize) · Vercel · Supabase (Postgres) · Fly.io |
+| **AI & Agents** | Claude Code · Codex · Cursor · MCP · OpenAI & Anthropic APIs |
 
-I'm building public demos of these patterns with made-up data. In the meantime, I'm happy to talk through how I'd approach a problem - [reach out on LinkedIn](https://www.linkedin.com/in/kevin-r-80b30873).
+---
+
+> **What's next:** I'm packaging sanitized public demos of these patterns with synthetic data. In the meantime, always happy to talk GTM systems, RevOps architecture, or AI guardrails — **[reach out on LinkedIn](https://www.linkedin.com/in/kevin-r-80b30873)**.
