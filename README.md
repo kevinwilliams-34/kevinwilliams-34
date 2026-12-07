@@ -18,7 +18,7 @@ My work sits where **Revenue Operations** meets **AI systems**: useful automatio
 ### How I design AI for RevOps
 
 ```mermaid
-flowchart LR
+flowchart TB
     Ask["Question or request"] --> Agent["AI agent"]
     Memory["Shared memory<br/>decisions, playbooks, lessons"] <--> Agent
     Data["Live CRM, billing<br/>and support data"] --> Agent
@@ -36,12 +36,10 @@ flowchart LR
 
 ### Core stack
 
-| | |
-|---|---|
-| **GTM and ops** | HubSpot, Salesforce, Stripe, Outreach, Slack, Linear, Notion, Intercom, Metabase |
-| **Build** | TypeScript, Python, SQL, Node.js, Bun |
-| **Cloud and data** | Cloudflare Workers, Vercel, Supabase (Postgres), Fly.io |
-| **AI** | Claude Code, Codex, Cursor, MCP, OpenAI and Anthropic APIs |
+- **GTM and ops:** HubSpot, Salesforce, Stripe, Outreach, Slack, Linear, Notion, Intercom, Metabase
+- **Build:** TypeScript, Python, SQL, Node.js, Bun
+- **Cloud and data:** Cloudflare Workers, Vercel, Supabase (Postgres), Fly.io
+- **AI:** Claude Code, Codex, Cursor, MCP, OpenAI and Anthropic APIs
 
 ### What's next
 
