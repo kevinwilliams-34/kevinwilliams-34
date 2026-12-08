@@ -41,4 +41,8 @@ My work sits where **Revenue Operations** meets **AI systems**: practical automa
 
 ---
 
-> **What's next:** I'm packaging sanitized public demos of these patterns with synthetic data. In the meantime, always happy to talk GTM systems, RevOps architecture, or AI guardrails — **[reach out on LinkedIn](https://www.linkedin.com/in/kevin-r-80b30873)**.
+### See My Work
+
+**[Sample GTM Systems Check →](https://kevinwilliams-34.github.io/gtm-systems-check-sample/)** A RevOps audit of a made-up company: how its tools connect, what to fix first, and a preview of every change. ([Code](https://github.com/kevinwilliams-34/gtm-systems-check-sample))
+
+Want to talk GTM systems, RevOps or AI guardrails? **[Reach out on LinkedIn](https://www.linkedin.com/in/kevin-r-80b30873)**.
