@@ -30,6 +30,23 @@ My work sits where **Revenue Operations** meets **AI systems**: practical automa
 
 ---
 
+### Selected Builds
+
+#### Public Interactive Demo
+**[Sample GTM Systems Check →](https://kevinwilliams-34.github.io/gtm-systems-check-sample/)** · [View Code](https://github.com/kevinwilliams-34/gtm-systems-check-sample)  
+A zero-dependency Python RevOps audit on synthetic SaaS data: reconciles CRM vs. billing MRR to the exact dollar with an assertion-checked bridge, catches misrouted leads to departed reps, flags AI notetakers overwriting human edits within 48 hours, normalizes status/domain drift, and previews every fix before anything changes.
+
+#### Production Patterns *(Private Repos — Live Walkthroughs Available)*
+
+| System Pattern | Stack | Architecture & Guardrails |
+| --- | --- | --- |
+| **Guardrailed RevOps Slack Agent & Ops Board** | Cloudflare Workers · Vectorize · Queues · Supabase · Next.js | Answers GTM asks from live CRM, billing, and ticketing APIs + RAG; gates every write behind a diff preview, single-approver `yes` confirmation, one-shot execution claim, Supabase write ledger, and fail-closed `DRY_RUN`. |
+| **Shared Persistent Memory Vault & Local Search** | Python · Markdown · Embedded PGLite · Local Embeddings · Sigma.js | Git-versioned knowledge vault with hybrid keyword + local vector search (zero external embedding keys) and graph clustering so agents retain decisions, playbooks, and incident lessons across sessions. |
+| **Daily Operating System & Headless Chief-of-Staff** | TypeScript (Bun) · Tauri · Cloudflare Workers + D1 · MCP · Python | Scheduled headless morning briefs and meeting prep enforcing strict tool allowlists, spend caps, deduped Slack DMs via a 1-minute watchdog cron, and a Python policy/secret scrubber. |
+| **CRM Governance & Billing-to-CRM Pipelines** | TypeScript · Python · Hono · Cloudflare D1/R2 · Vercel | CRM property governance CLI/dashboard, nightly billing-to-CRM deduplication, bidirectional outreach task syncs, call-scoring engines, and Svix-verified webhook monitors. |
+
+---
+
 ### Core Stack
 
 | Layer | Tools |
@@ -41,8 +58,4 @@ My work sits where **Revenue Operations** meets **AI systems**: practical automa
 
 ---
 
-### See My Work
-
-**[Sample GTM Systems Check →](https://kevinwilliams-34.github.io/gtm-systems-check-sample/)** A RevOps audit of a made-up company: how its tools connect, what to fix first, and a preview of every change. ([Code](https://github.com/kevinwilliams-34/gtm-systems-check-sample))
-
-Want to talk GTM systems, RevOps or AI guardrails? **[Reach out on LinkedIn](https://www.linkedin.com/in/kevin-r-80b30873)**.
+Want to talk GTM systems, RevOps architecture, or AI guardrails—or walk through any of these builds? **[Reach out on LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)**.
