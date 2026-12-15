@@ -1,6 +1,6 @@
 # Kevin Williams
 
-**GTM Systems · RevOps · AI Ops** — Atlanta, GA · [LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)
+**GTM Systems · RevOps · AI Ops** — Atlanta, GA · **[krwilliams.dev →](https://krwilliams.dev)** · [LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)
 
 I'm a RevOps operator who builds. I turn messy GTM workflows, CRM data, and scattered team knowledge into internal tools people can trust—learning core software fundamentals (APIs, write guardrails, persistent state, deployment, and operational trade-offs) by shipping them.
 
@@ -32,9 +32,11 @@ My work sits where **Revenue Operations** meets **AI systems**: practical automa
 
 ### Selected Builds
 
-#### Public Interactive Demo
-**[Sample GTM Systems Check →](https://kevinwilliams-34.github.io/gtm-systems-check-sample/)** · [View Code](https://github.com/kevinwilliams-34/gtm-systems-check-sample)  
-A zero-dependency Python RevOps audit on synthetic SaaS data: reconciles CRM vs. billing MRR to the exact dollar with an assertion-checked bridge, catches misrouted leads to departed reps, flags AI notetakers overwriting human edits within 48 hours, normalizes status/domain drift, and previews every fix before anything changes.
+#### Public Interactive Workbench & Demos
+- **[krwilliams.dev — Personal Engineering Workbench →](https://krwilliams.dev)**  
+  Interactive 94-system GTM & AI architecture index, 3-tool live sandbox (AI write-gate proxy, CRM ↔ Stripe MRR bridge calculator, and lead-routing failover ladder), and production teardowns.
+- **[Sample GTM Systems Check →](https://kevinwilliams-34.github.io/gtm-systems-check-sample/)** · [View Code](https://github.com/kevinwilliams-34/gtm-systems-check-sample)  
+  A zero-dependency Python RevOps audit on synthetic SaaS data: reconciles CRM vs. billing MRR to the exact dollar with an assertion-checked bridge, catches misrouted leads to departed reps, flags AI notetakers overwriting human edits within 48 hours, normalizes status/domain drift, and previews every fix before anything changes.
 
 #### Production Patterns *(Private Repos — Live Walkthroughs Available)*
 
@@ -58,4 +60,4 @@ A zero-dependency Python RevOps audit on synthetic SaaS data: reconciles CRM vs.
 
 ---
 
-Want to talk GTM systems, RevOps architecture, or AI guardrails—or walk through any of these builds? **[Reach out on LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)**.
+Explore the full interactive workbench at **[krwilliams.dev →](https://krwilliams.dev)** or **[reach out on LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)**.
