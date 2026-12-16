@@ -1,40 +1,40 @@
 # Kevin Williams
 
-**GTM Systems · RevOps · AI Ops** — Atlanta, GA · **[krwilliams.dev →](https://krwilliams.dev)** · [LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)
+**Revenue infrastructure, shipped and inspectable**
 
-I'm a RevOps operator who builds. I turn messy GTM workflows, CRM data, and scattered team knowledge into internal tools people can trust—learning core software fundamentals (APIs, write guardrails, persistent state, deployment, and operational trade-offs) by shipping them.
+**GTM Systems · RevOps · AI Ops** — Atlanta, GA · **[krwilliams.dev →](https://krwilliams.dev)** · [Module Center →](https://krwilliams.dev/#index) · [Resume & PDF →](https://krwilliams.dev/#resume) · [LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)
 
-My work sits where **Revenue Operations** meets **AI systems**: practical automation that moves fast, with a human firmly in control of what changes.
+Seven years inside high-growth revenue teams—from frontline support and carrying a quota to owning the CRM, billing, and automation stack. Every tool in this portfolio is built in **TypeScript, Python, and Cloudflare** around one rule: **preview the change, require a human yes, and keep a 30-day undo.**
 
 ---
 
-### What I Build
+### Core Principles
 
-| CRM & Pipeline Integrity | Connected GTM Systems | Guardrailed AI Ops |
+| Clean Data | Safe AI | Built to Last |
 | --- | --- | --- |
-| Clean schemas, disciplined lifecycle stages, and reporting teams actually trust | Bidirectional syncs and health watchdogs keeping sales, billing, and support aligned | Agents that answer from live data, preview every mutation, and ask before writing |
+| CRM deals and Stripe billing reconciled to the exact dollar with zero silent drift | Human-in-the-loop approval locks before any live customer record mutates | Documented schemas, version control, 30-day undo snapshots, and zero black boxes |
 
 ---
 
-### How I Design AI for RevOps
+### How Every System Gets Built
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/revops-ai-loop-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/revops-ai-loop-light.svg" />
-  <img alt="How I Design AI for RevOps — Live Context to Human-in-the-Loop Gate to Auditable Execution" src="./assets/revops-ai-loop-light.svg" width="100%" />
+  <img alt="How Every System Gets Built — Live Context to Human-in-the-Loop Gate to Auditable Execution" src="./assets/revops-ai-loop-light.svg" width="100%" />
 </picture>
 
-- **Guardrails before autonomy.** Fail-closed dry-run defaults, explicit human approval on writes, one-shot execution locks, and an audit log you can unwind.
-- **Honest trade-offs.** Documenting failure modes, rate limits, and invariants that must not break—not just the happy path.
-- **Context that compounds.** Separating durable institutional memory from stateless runs so agents don't start every session cold.
+- **Read live data safely.** Pull real CRM, Stripe, and schema context in read-only mode so decisions never rely on stale exports.
+- **Preview before writing.** Default to `DRY_RUN=true` and surface exact record + dollar impact before anything changes.
+- **Require a human `yes`.** Route high-impact writes to Slack with a one-time approval lock and 30-day rollback snapshot.
 
 ---
 
 ### Selected Builds
 
-#### Public Interactive Workbench & Demos
-- **[krwilliams.dev — Personal Engineering Workbench →](https://krwilliams.dev)**  
-  Interactive 94-system GTM & AI architecture index, 3-tool live sandbox (AI write-gate proxy, CRM ↔ Stripe MRR bridge calculator, and lead-routing failover ladder), and production teardowns.
+#### Living Portfolio & Public Demos
+- **[krwilliams.dev — Living Revenue Systems Portfolio →](https://krwilliams.dev)**  
+  Interactive 4-tab portfolio (**Home · 94-Module Index · Resume & PDF · Contact**) featuring the searchable 94-architecture Module Center, interactive GTM Stack Proficiency dossier (**HubSpot · Salesforce · Clay · Stripe**), and human-in-the-loop architecture diagrams.
 - **[Sample GTM Systems Check →](https://kevinwilliams-34.github.io/gtm-systems-check-sample/)** · [View Code](https://github.com/kevinwilliams-34/gtm-systems-check-sample)  
   A zero-dependency Python RevOps audit on synthetic SaaS data: reconciles CRM vs. billing MRR to the exact dollar with an assertion-checked bridge, catches misrouted leads to departed reps, flags AI notetakers overwriting human edits within 48 hours, normalizes status/domain drift, and previews every fix before anything changes.
 
@@ -49,15 +49,15 @@ My work sits where **Revenue Operations** meets **AI systems**: practical automa
 
 ---
 
-### Core Stack
+### Core GTM & Engineering Stack
 
 | Layer | Tools |
 | --- | --- |
-| **GTM & Ops** | HubSpot · Salesforce · Stripe · Outreach · Slack · Linear · Notion · Intercom · Metabase |
-| **Build** | TypeScript · Python · SQL · Node.js · Bun |
-| **Cloud & Data** | Cloudflare Workers (D1, KV, Queues, Vectorize) · Vercel · Supabase (Postgres) · Fly.io |
+| **Core GTM Pillars** | **HubSpot** *(RevOps Certified)* · **Salesforce** *(Admin & Platform App Builder)* · **Clay** · **Stripe** |
+| **Extended Ops** | Outreach · Looker · Metabase · Slack · Linear · Notion · Intercom |
+| **Build & Cloud** | TypeScript · Python · SQL · Cloudflare Workers (D1, KV, Queues, Vectorize) · Vercel · Supabase |
 | **AI & Agents** | Claude Code · Codex · Cursor · MCP · OpenAI & Anthropic APIs |
 
 ---
 
-Explore the full interactive workbench at **[krwilliams.dev →](https://krwilliams.dev)** or **[reach out on LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)**.
+Inspect all 94 architectures at **[krwilliams.dev →](https://krwilliams.dev)**, view the **[redacted resume PDF →](https://krwilliams.dev/resume.pdf)**, or **[connect on LinkedIn →](https://www.linkedin.com/in/kevin-r-80b30873)** *(open to full-time W-2 & contract roles — remote US or Atlanta hybrid)*.
